@@ -1,0 +1,2 @@
+Main-Class: MacroToggler
+Class-Path: libs/jnativehook-2.0.3.jar
