@@ -6,3 +6,5 @@ just click the "run.bat" file, it runs in the background and there is no UI, and
 this is awful but i can't be bothered to """make""" a better one .
 
 only uploaded for archive purpose.
+
+requires java,autohotkey 
